@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body class="pb-5">
+    <div class="loading position-fixed z-3 bg-black bg-opacity-50 w-100 h-100">
+      <div class="spinner position-relative top-50 start-50">
+        <div class="spinner-border text-light" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+      </div>
+    </div>
+    <section class="games">
+      <header>
+        <img src="./images/imgi_1_wraper.png" class="w-100" />
+      </header>
+      <div class="container mb-5 position-sticky top-0 z-2">
+        <nav
+          class="navbar navbar-expand-lg bg-body-tertiary rounded-4"
+          data-bs-theme="dark"
+        >
+          <div class="container-fluid">
+            <h1 class="navbar-brand m-0 text-uppercase">
+              <img src="./images/imgi_2_logo-sm.png" class="d-inline-block" />
+              Game Reviews
+            </h1>
+            <button
+              class="navbar-toggler"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#navbarNav"
+              aria-controls="navbarNav"
+              aria-expanded="false"
+              aria-label="Toggle navigation"
+            >
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+              <ul class="navbar-nav text-uppercase ms-auto genres">
+                <li class="nav-item">
+                  <a
+                    class="nav-link text-white active"
+                    role="button"
+                    aria-current="page"
+                    data-category="mmorpg"
+                    >mmorpg</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a
+                    class="nav-link text-white"
+                    role="button"
+                    data-category="shooter"
+                    >shooter</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a
+                    class="nav-link text-white"
+                    role="button"
+                    data-category="sailing"
+                    >sailing</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a
+                    class="nav-link text-white"
+                    role="button"
+                    data-category="permadeath"
+                    >permadeath</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a
+                    class="nav-link text-white"
+                    role="button"
+                    data-category="superhero"
+                    >superhero</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a
+                    class="nav-link text-white"
+                    role="button"
+                    data-category="pixel"
+                    >pixel</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+      </div>
+      <main class="container">
+        <div
+          class="row row-cols-1 row-cols-md-2 row-cols-lg-3 row-cols-xl-4 g-4 justify-content-center"
+          id="games"
+        ></div>
+      </main>
+    </section>
+    <section class="details text-white d-none">
+      <div class="container">
+        <header class="d-flex justify-content-between m-4">
+          <h4>Game Details</h4>
+          <button class="btn-close btn-close-white" id="closeBtn"></button>
+        </header>
+        <div class="row g-4" id="details"></div>
+      </div>
+    </section>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/index.js" type="module"></script>
+  </body>
+</html>
